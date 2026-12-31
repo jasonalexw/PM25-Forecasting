@@ -1,8 +1,5 @@
 # PM2.5 Multi-Horizon Forecasting
 
-Final Project Supervised Machine Learning
-Kelompok 5 - Institut Teknologi Sepuluh Nopember
-
 ## Project Overview
 
 This project compares the accuracy and interpretability
